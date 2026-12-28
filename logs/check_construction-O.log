@@ -1,0 +1,12 @@
+Proposition 3: 400 random pairs R, R'
+Theorem 2 (b): 294 pairs (n, k), k odd
+Theorem 2 (c): k = 2, n = 8: h(G) = 4, lower bound 3
+Theorem 2 (c): k = 2, n = 24: h(G) = 10, lower bound 9
+Theorem 2 (c): k = 2, n = 56: h(G) = 22, lower bound 21
+Theorem 2 (c): k = 4, n = 24: h(G) = 7, lower bound 5
+Theorem 2 (c): k = 4, n = 48: h(G) = 12, lower bound 10
+Theorem 2 (c): k = 4, n = 72: h(G) = 17, lower bound 15
+Theorem 2 (c): k = 6, n = 48: h(G) = 10, lower bound 7
+Theorem 2 (c): k = 6, n = 96: h(G) = 17, lower bound 14
+Theorem 2 (c): k = 8, n = 80: h(G) = 13, lower bound 9
+OK check_construction

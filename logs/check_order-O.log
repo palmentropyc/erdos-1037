@@ -1,0 +1,7 @@
+all pairs with n <= 2500: 1562500
+sampled pairs with 2^12 <= n < 2^60: 72000
+example n = 60, k = 20: 51 distinct degrees, clique number 19, independence number 14
+example n = 90, k = 30: 78 distinct degrees, clique number 18, independence number 21
+example n = 120, k = 25: 104 distinct degrees, clique number 24, independence number 27
+example n = 150, k = 40: 129 distinct degrees, clique number 28, independence number 25
+OK check_order
